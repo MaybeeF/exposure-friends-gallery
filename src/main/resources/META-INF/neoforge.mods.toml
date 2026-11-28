@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="friendsgallery"
+version="0.10.0"
+displayName="Exposure Friends Gallery"
+description="Shared read-only photo gallery with likes."
+[[mixins]]
+config="friendsgallery.mixins.json"
+[[dependencies.friendsgallery]]
+modId="exposure"
+type="required"
+versionRange="[1.9.21]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.friendsgallery]]
+modId="exposure_catalog"
+type="required"
+versionRange="[1.1.2]"
+ordering="AFTER"
+side="BOTH"

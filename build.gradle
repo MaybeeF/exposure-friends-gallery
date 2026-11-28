@@ -1,0 +1,6 @@
+plugins { id 'java'; id 'net.neoforged.moddev' version '2.0.107' }
+version = '0.10.0'; group = 'gallery'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge { version = '21.1.267' }
+dependencies { compileOnly files('libs/exposure-neoforge-1.21.1-1.9.21.jar', 'libs/exposure_catalog-neoforge-1.1.2.jar') }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.compilerArgs += ['-proc:none'] }
