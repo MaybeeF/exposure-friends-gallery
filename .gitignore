@@ -22,3 +22,46 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Gradle
+.gradle/
+build/
+out/
+
+# Local dependencies
+libs/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Minecraft development environment
+run/
+runs/
+logs/
+crash-reports/
+saves/
+config/
+options.txt
+usercache.json
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Local settings and secrets
+.env
+.env.*
+local.properties
+secrets.properties
+
+# Build logs
+*.log
+build-log.txt
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
