@@ -1,19 +1,24 @@
 modLoader="javafml"
 loaderVersion="[4,)"
 license="MIT"
+
 [[mods]]
 modId="friendsgallery"
-version="0.10.0"
+version="0.10.1"
 displayName="Exposure Friends Gallery"
-description="Shared read-only photo gallery with likes."
+authors="MaybeeF"
+description="A social photo-sharing addon for Exposure featuring shared galleries, likes, comments, favorites, player avatars, PNG export, and multilingual support."
+
 [[mixins]]
 config="friendsgallery.mixins.json"
+
 [[dependencies.friendsgallery]]
 modId="exposure"
 type="required"
 versionRange="[1.9.21]"
 ordering="AFTER"
 side="BOTH"
+
 [[dependencies.friendsgallery]]
 modId="exposure_catalog"
 type="required"
